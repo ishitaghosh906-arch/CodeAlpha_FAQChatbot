@@ -1,0 +1,1139 @@
+{
+  "faqs": [
+    {
+      "question": "What is Artificial Intelligence?",
+      "variations": [
+        "What is AI?",
+        "Explain AI in simple words.",
+        "Tell me about artificial intelligence.",
+        "What do you mean by AI?",
+        "Can you explain the concept of AI?",
+        "What exactly is artificial intelligence?",
+        "How would you define AI?"
+      ],
+      "answer": "Artificial Intelligence (AI) is a branch of computer science that enables machines to perform tasks that normally require human intelligence, such as learning, reasoning, problem-solving and decision-making."
+    },
+    {
+      "question": "What are the main goals of Artificial Intelligence?",
+      "variations": [
+        "Why was AI developed?",
+        "What is the purpose of AI?",
+        "What does AI aim to achieve?",
+        "What are the objectives of artificial intelligence?"
+      ],
+      "answer": "The main goals of AI include learning, reasoning, problem-solving, perception, language understanding, planning and decision-making."
+    },
+    {
+      "question": "What are the different types of AI?",
+      "variations": [
+        "How many types of artificial intelligence exist?",
+        "Explain the classification of AI.",
+        "What are the categories of AI?",
+        "How can AI be classified?"
+      ],
+      "answer": "AI is commonly classified into Narrow AI, General AI and Super AI based on capabilities. General AI and Super AI remain hypothetical concepts."
+    },
+    {
+      "question": "What is Narrow AI?",
+      "variations": [
+        "Explain weak AI.",
+        "What is task-specific artificial intelligence?",
+        "Give an example of narrow AI.",
+        "What does narrow intelligence mean?"
+      ],
+      "answer": "Narrow AI is designed to perform specific tasks, such as voice recognition, recommendation systems and image classification."
+    },
+    {
+      "question": "What is Artificial General Intelligence?",
+      "variations": [
+        "What is AGI?",
+        "Explain general AI.",
+        "Can AI perform all human intellectual tasks?",
+        "What is strong AI?"
+      ],
+      "answer": "Artificial General Intelligence (AGI) refers to a hypothetical AI system capable of performing a wide range of intellectual tasks at a human-like level."
+    },
+    {
+      "question": "Can AI think like humans?",
+      "variations": [
+        "Does artificial intelligence have human-like thinking?",
+        "Can machines think?",
+        "Do computers understand like people?",
+        "Is AI capable of human reasoning?"
+      ],
+      "answer": "Current AI systems can perform tasks that resemble some human thinking abilities, but they do not think or understand the world in the same way humans do."
+    },
+    {
+      "question": "What is Machine Learning?",
+      "variations": [
+        "Define machine learning.",
+        "Explain ML in simple words.",
+        "How does a machine learn?",
+        "What do you mean by ML?",
+        "Tell me about machine learning."
+      ],
+      "answer": "Machine Learning is a subset of AI that allows computer systems to learn patterns from data and make predictions without being explicitly programmed for every task."
+    },
+    {
+      "question": "How does Machine Learning work?",
+      "variations": [
+        "Explain the working of ML.",
+        "How do machines learn from data?",
+        "What happens during machine learning?",
+        "Describe the machine learning process."
+      ],
+      "answer": "Machine Learning works by training algorithms on data, identifying patterns and using the learned patterns to make predictions or decisions."
+    },
+    {
+      "question": "What is the difference between AI and Machine Learning?",
+      "variations": [
+        "How are AI and ML different?",
+        "Compare AI and ML.",
+        "Is machine learning the same as AI?",
+        "Differentiate between artificial intelligence and machine learning."
+      ],
+      "answer": "Artificial Intelligence is the broader field of creating intelligent systems, while Machine Learning is a subset of AI that focuses on learning from data."
+    },
+    {
+      "question": "What are the types of Machine Learning?",
+      "variations": [
+        "How many types of ML are there?",
+        "Explain different machine learning approaches.",
+        "Classify machine learning techniques.",
+        "What are the main learning methods in ML?"
+      ],
+      "answer": "The main types of Machine Learning are supervised learning, unsupervised learning, semi-supervised learning and reinforcement learning."
+    },
+    {
+      "question": "What is Supervised Learning?",
+      "variations": [
+        "Explain supervised machine learning.",
+        "What is learning with labeled data?",
+        "How does supervised learning work?",
+        "Give an example of supervised learning."
+      ],
+      "answer": "Supervised Learning trains a model using labeled data, where each training example contains an input and its correct output."
+    },
+    {
+      "question": "What is Unsupervised Learning?",
+      "variations": [
+        "Explain unsupervised machine learning.",
+        "What is learning without labels?",
+        "How does unsupervised learning work?",
+        "Give an example of unsupervised learning."
+      ],
+      "answer": "Unsupervised Learning uses unlabeled data to discover hidden patterns, structures or groups within the data."
+    },
+    {
+      "question": "What is Reinforcement Learning?",
+      "variations": [
+        "Explain reinforcement learning in simple words.",
+        "How does an AI agent learn through rewards?",
+        "What is reward-based machine learning?",
+        "Give an example of reinforcement learning."
+      ],
+      "answer": "Reinforcement Learning is a learning approach in which an agent interacts with an environment and learns through rewards and penalties."
+    },
+    {
+      "question": "What is Semi-Supervised Learning?",
+      "variations": [
+        "Explain semi-supervised machine learning.",
+        "What happens when labeled and unlabeled data are combined?",
+        "How does semi-supervised learning work?"
+      ],
+      "answer": "Semi-Supervised Learning combines a small amount of labeled data with a larger amount of unlabeled data during training."
+    },
+    {
+      "question": "What is a Machine Learning algorithm?",
+      "variations": [
+        "Define an ML algorithm.",
+        "What are learning algorithms?",
+        "How do machine learning algorithms work?",
+        "What is the role of an algorithm in ML?"
+      ],
+      "answer": "A Machine Learning algorithm is a mathematical procedure that learns patterns from data to make predictions or discover relationships."
+    },
+    {
+      "question": "What is a training dataset?",
+      "variations": [
+        "What is training data?",
+        "Why is training data needed?",
+        "Explain the purpose of a training dataset.",
+        "What data is used to train an ML model?"
+      ],
+      "answer": "A training dataset is the collection of examples used by a machine learning model to learn patterns and relationships."
+    },
+    {
+      "question": "Why do we split data into training and testing sets?",
+      "variations": [
+        "What is train test split?",
+        "Why is test data important?",
+        "Explain training and testing datasets.",
+        "What is the purpose of dividing a dataset?"
+      ],
+      "answer": "Training data teaches the model, while testing data evaluates how well the model performs on previously unseen examples."
+    },
+    {
+      "question": "What is overfitting in Machine Learning?",
+      "variations": [
+        "Explain overfitting.",
+        "Why does a model perform well on training data but poorly on new data?",
+        "What happens when a model memorizes training examples?",
+        "How does overfitting affect ML performance?"
+      ],
+      "answer": "Overfitting occurs when a model learns the training data too closely, including noise, and performs poorly on new unseen data."
+    },
+    {
+      "question": "What is underfitting?",
+      "variations": [
+        "Explain underfitting in ML.",
+        "Why does a model fail to learn patterns?",
+        "What happens when a model is too simple?",
+        "How is underfitting caused?"
+      ],
+      "answer": "Underfitting occurs when a model is too simple to learn the important patterns in the training data."
+    },
+    {
+      "question": "What is model accuracy?",
+      "variations": [
+        "How do we measure prediction accuracy?",
+        "What does accuracy mean in machine learning?",
+        "How can model performance be evaluated?"
+      ],
+      "answer": "Accuracy measures the proportion of correct predictions made by a classification model out of all predictions."
+    },
+    {
+      "question": "What is Deep Learning?",
+      "variations": [
+        "Explain deep learning.",
+        "What is DL?",
+        "How does deep learning work?",
+        "What do you mean by deep neural learning?"
+      ],
+      "answer": "Deep Learning is a subset of Machine Learning that uses neural networks with multiple layers to learn complex patterns from data."
+    },
+    {
+      "question": "How is Deep Learning different from Machine Learning?",
+      "variations": [
+        "Compare deep learning and machine learning.",
+        "What is the difference between DL and ML?",
+        "Is deep learning a type of machine learning?",
+        "Why is deep learning different from traditional ML?"
+      ],
+      "answer": "Deep Learning uses multi-layer neural networks and can automatically learn complex features, while traditional Machine Learning often relies more on manually selected features."
+    },
+    {
+      "question": "What is a Neural Network?",
+      "variations": [
+        "Explain neural networks.",
+        "What is an artificial neural network?",
+        "How does a neural network function?",
+        "What are interconnected artificial neurons?"
+      ],
+      "answer": "A Neural Network is a computational model inspired by the brain. It consists of interconnected artificial neurons arranged in layers."
+    },
+    {
+      "question": "What is an artificial neuron?",
+      "variations": [
+        "Explain the basic unit of a neural network.",
+        "What is a perceptron?",
+        "How does an artificial neuron work?"
+      ],
+      "answer": "An artificial neuron is a basic computational unit of a neural network that receives inputs, applies weights and an activation function, and produces an output."
+    },
+    {
+      "question": "What are the layers of a neural network?",
+      "variations": [
+        "Explain the structure of a neural network.",
+        "What is an input layer?",
+        "What is a hidden layer?",
+        "What is an output layer?"
+      ],
+      "answer": "A typical neural network contains an input layer, one or more hidden layers and an output layer."
+    },
+    {
+      "question": "What is an activation function?",
+      "variations": [
+        "Why are activation functions used?",
+        "Explain ReLU and sigmoid.",
+        "What is the role of activation in neural networks?"
+      ],
+      "answer": "An activation function transforms a neuron's input into an output and helps neural networks learn complex, non-linear relationships."
+    },
+    {
+      "question": "What is backpropagation?",
+      "variations": [
+        "Explain backpropagation in neural networks.",
+        "How are neural network weights updated?",
+        "What is backward propagation?",
+        "How does a neural network reduce prediction errors?"
+      ],
+      "answer": "Backpropagation is an algorithm used to calculate gradients of a neural network's loss with respect to its parameters so that the model can be trained."
+    },
+    {
+      "question": "What is an epoch in Deep Learning?",
+      "variations": [
+        "What does one epoch mean?",
+        "Explain epochs in neural network training.",
+        "How many times does a model see the training data?"
+      ],
+      "answer": "An epoch is one complete pass through the entire training dataset during model training."
+    },
+    {
+      "question": "What is Natural Language Processing?",
+      "variations": [
+        "What is NLP?",
+        "Explain NLP in simple words.",
+        "How do computers process human language?",
+        "What is language processing in AI?"
+      ],
+      "answer": "Natural Language Processing (NLP) is a field of AI that enables computers to process, analyze and understand human language."
+    },
+    {
+      "question": "What is tokenization?",
+      "variations": [
+        "Explain tokenization in NLP.",
+        "How is text divided into tokens?",
+        "What are tokens in natural language processing?"
+      ],
+      "answer": "Tokenization is the process of splitting text into smaller units called tokens, such as words, subwords or sentences."
+    },
+    {
+      "question": "What are stop words in NLP?",
+      "variations": [
+        "Define stop words.",
+        "Why are common words removed during text processing?",
+        "What is stop word removal?"
+      ],
+      "answer": "Stop words are common words that may be removed during some text-processing tasks because they often carry limited information for a particular analysis."
+    },
+    {
+      "question": "What is stemming?",
+      "variations": [
+        "Explain stemming in NLP.",
+        "How are words reduced to their root form?",
+        "What is the purpose of stemming?"
+      ],
+      "answer": "Stemming is an NLP technique that reduces words to their root-like base form by removing prefixes or suffixes."
+    },
+    {
+      "question": "What is lemmatization?",
+      "variations": [
+        "Explain lemmatization.",
+        "How is lemmatization different from stemming?",
+        "What is the dictionary form of a word?"
+      ],
+      "answer": "Lemmatization reduces a word to its meaningful dictionary base form using linguistic information."
+    },
+    {
+      "question": "What is sentiment analysis?",
+      "variations": [
+        "How can AI identify emotions in text?",
+        "Explain opinion mining.",
+        "What is text sentiment detection?",
+        "How does a computer identify positive and negative opinions?"
+      ],
+      "answer": "Sentiment analysis is an NLP task that identifies opinions or emotions in text, often classifying them as positive, negative or neutral."
+    },
+    {
+      "question": "What is Computer Vision?",
+      "variations": [
+        "Explain computer vision.",
+        "How do computers understand images?",
+        "What is visual intelligence in AI?",
+        "How can AI analyze videos and pictures?"
+      ],
+      "answer": "Computer Vision is a field of AI that enables computers to interpret and analyze visual information from images and videos."
+    },
+    {
+      "question": "What is object detection?",
+      "variations": [
+        "How does AI identify objects in pictures?",
+        "Explain object detection in computer vision.",
+        "What are bounding boxes?",
+        "How can a computer locate multiple objects in an image?"
+      ],
+      "answer": "Object detection is a computer vision task that identifies objects in an image or video and locates them using bounding boxes."
+    },
+    {
+      "question": "What is image classification?",
+      "variations": [
+        "How does AI classify images?",
+        "Explain image recognition categories.",
+        "What is image labeling?",
+        "How can a model identify what an image contains?"
+      ],
+      "answer": "Image classification is a computer vision task that assigns a category or label to an entire image."
+    },
+    {
+      "question": "What is Generative AI?",
+      "variations": [
+        "What is GenAI?",
+        "Explain generative artificial intelligence.",
+        "How can AI create new content?",
+        "What is content-generating AI?"
+      ],
+      "answer": "Generative AI refers to AI systems that can create new content, including text, images, audio, video and code."
+    },
+    {
+      "question": "What is a Large Language Model?",
+      "variations": [
+        "What is an LLM?",
+        "Explain large language models.",
+        "How do language models generate text?",
+        "What type of AI powers conversational assistants?"
+      ],
+      "answer": "A Large Language Model (LLM) is an AI model trained on large amounts of text to understand and generate human-like language."
+    },
+    {
+      "question": "What is a prompt in AI?",
+      "variations": [
+        "What does prompting mean?",
+        "How do I give instructions to an AI model?",
+        "What is prompt engineering?",
+        "Why are prompts important?"
+      ],
+      "answer": "A prompt is an instruction or input given to an AI system to guide the response or content it generates."
+    },
+    {
+      "question": "What are AI hallucinations?",
+      "variations": [
+        "Why does AI sometimes give false information?",
+        "What happens when an AI invents facts?",
+        "Explain hallucination in language models.",
+        "Can AI confidently provide incorrect answers?"
+      ],
+      "answer": "AI hallucinations are outputs in which an AI system produces information that sounds convincing but is incorrect, unsupported or fabricated."
+    },
+    {
+      "question": "What is a Transformer model?",
+      "variations": [
+        "Explain Transformer architecture.",
+        "What is attention in AI models?",
+        "How do Transformer neural networks work?",
+        "What architecture is used by many modern language models?"
+      ],
+      "answer": "A Transformer is a neural network architecture that uses attention mechanisms to process relationships between elements in sequential data."
+    },
+    {
+      "question": "What is an embedding in AI?",
+      "variations": [
+        "Explain vector embeddings.",
+        "How are words represented numerically?",
+        "What is a text embedding?",
+        "Why are embeddings used in machine learning?"
+      ],
+      "answer": "An embedding is a numerical vector representation of data, such as a word or sentence, designed to capture useful features or relationships."
+    },
+    {
+      "question": "What is TF-IDF?",
+      "variations": [
+        "Explain term frequency inverse document frequency.",
+        "How does TF-IDF represent text?",
+        "Why is TF-IDF used in NLP?",
+        "How do we calculate word importance in documents?"
+      ],
+      "answer": "TF-IDF stands for Term Frequency-Inverse Document Frequency. It represents text numerically by considering how important a word is in a document compared with a collection of documents."
+    },
+    {
+      "question": "What is cosine similarity?",
+      "variations": [
+        "Explain cosine similarity in machine learning.",
+        "How do we measure text similarity?",
+        "How can two text vectors be compared?",
+        "What is the cosine distance concept?"
+      ],
+      "answer": "Cosine similarity measures how similar two vectors are by calculating the cosine of the angle between them. It is commonly used in text similarity tasks."
+    },
+    {
+      "question": "What is Robotics?",
+      "variations": [
+        "Explain robotics in AI.",
+        "How is artificial intelligence used in robots?",
+        "What is an intelligent robot?",
+        "How do robots make decisions?"
+      ],
+      "answer": "Robotics is a field involving the design, construction and programming of robots. AI can help robots perceive their environment and make decisions."
+    },
+    {
+      "question": "What are the applications of AI?",
+      "variations": [
+        "Where is artificial intelligence used?",
+        "Give real-life examples of AI.",
+        "How is AI useful in everyday life?",
+        "Which industries use artificial intelligence?"
+      ],
+      "answer": "AI is used in healthcare, education, finance, transportation, agriculture, manufacturing, entertainment and many other fields."
+    },
+    {
+      "question": "What are the limitations of Artificial Intelligence?",
+      "variations": [
+        "What are the disadvantages of AI?",
+        "What problems can AI systems have?",
+        "Why is AI not perfect?",
+        "What challenges affect AI systems?"
+      ],
+      "answer": "AI systems can make mistakes, depend on data quality, reflect bias, lack human judgment and struggle with situations outside their training."
+    },
+    {
+      "question": "What is bias in AI?",
+      "variations": [
+        "Explain algorithmic bias.",
+        "Why can AI produce unfair results?",
+        "What causes bias in machine learning?",
+        "How does biased training data affect AI?"
+      ],
+      "answer": "AI bias occurs when a system produces unfair or systematically skewed results, often because of biased data, design choices or evaluation methods."
+    },
+    {
+      "question": "What is ethical AI?",
+      "variations": [
+        "Explain responsible AI.",
+        "Why should AI be ethical?",
+        "What are the principles of ethical artificial intelligence?",
+        "How can AI be developed responsibly?"
+      ],
+      "answer": "Ethical AI refers to designing and using AI systems responsibly, with attention to fairness, transparency, privacy, safety and accountability."
+    },
+    {
+      "question": "How does AI help in healthcare?",
+      "variations": [
+        "What are the uses of AI in hospitals?",
+        "How is artificial intelligence used in medicine?",
+        "Can AI support doctors?",
+        "How does AI help patients and doctors?"
+      ],
+      "answer": "AI can support healthcare by helping analyze medical images, organize patient information, predict health risks, assist with research and support hospital administration. It is a tool for healthcare professionals, not a replacement for medical judgment."
+    },
+    {
+      "question": "How is AI used in education?",
+      "variations": [
+        "How can artificial intelligence help students?",
+        "What are the benefits of AI in schools?",
+        "How do teachers use AI?",
+        "Can AI personalize learning?"
+      ],
+      "answer": "AI can support education through personalized practice, tutoring tools, translation, accessibility features, automatic feedback, lesson planning and learning analytics. Teachers remain important for guidance, evaluation and student support."
+    },
+    {
+      "question": "How does AI help in agriculture?",
+      "variations": [
+        "What are the applications of AI in farming?",
+        "How can farmers use artificial intelligence?",
+        "Can AI detect crop diseases?",
+        "How is AI useful for agriculture?"
+      ],
+      "answer": "AI can help agriculture by analyzing crop images, identifying possible plant diseases, estimating yields, monitoring soil and weather data, supporting irrigation decisions and detecting patterns that may help farmers plan."
+    },
+    {
+      "question": "How is AI used in banking and finance?",
+      "variations": [
+        "How does AI help banks?",
+        "What are the uses of AI in financial services?",
+        "Can AI detect banking fraud?",
+        "How is machine learning used in finance?"
+      ],
+      "answer": "AI is used in banking for fraud detection, suspicious-transaction monitoring, customer support, document processing, credit-risk analysis and personalized services. Important financial decisions should include appropriate human oversight."
+    },
+    {
+      "question": "How does AI help in transportation?",
+      "variations": [
+        "What are the uses of AI in transport?",
+        "How is AI used in traffic management?",
+        "Can AI improve public transportation?",
+        "How does artificial intelligence help drivers?"
+      ],
+      "answer": "AI can support transportation through traffic prediction, route planning, demand forecasting, driver-assistance features, fleet management and maintenance prediction. These systems need careful testing because transport decisions can affect public safety."
+    },
+    {
+      "question": "How is AI used in business?",
+      "variations": [
+        "How can companies benefit from AI?",
+        "What does AI do in business management?",
+        "How do businesses use artificial intelligence?",
+        "Can AI improve business productivity?"
+      ],
+      "answer": "Businesses use AI to analyze data, forecast demand, answer common customer questions, summarize documents, support quality checks, automate repetitive tasks and assist decision-making. People should review important outputs."
+    },
+    {
+      "question": "How does AI help in customer service?",
+      "variations": [
+        "What is an AI customer support chatbot?",
+        "How do companies use AI chatbots?",
+        "Can AI answer customer questions?",
+        "How is AI used in call centers?"
+      ],
+      "answer": "AI can help customer service by answering frequently asked questions, routing requests, summarizing conversations, translating messages and providing support outside normal business hours. Complex or sensitive cases should be passed to a human representative."
+    },
+    {
+      "question": "How is AI used in manufacturing?",
+      "variations": [
+        "What are industrial applications of AI?",
+        "How does AI help factories?",
+        "Can AI detect product defects?",
+        "How is AI used in production lines?"
+      ],
+      "answer": "Manufacturers use AI for visual quality inspection, equipment maintenance prediction, production planning, supply-chain forecasting and process optimization. Human workers are still needed to supervise systems and handle unexpected situations."
+    },
+    {
+      "question": "How can AI help people with disabilities?",
+      "variations": [
+        "How is AI used for accessibility?",
+        "Can AI help visually impaired people?",
+        "What assistive technologies use AI?",
+        "How does AI make technology more accessible?"
+      ],
+      "answer": "AI can support accessibility through speech-to-text, text-to-speech, image descriptions, live captions, translation, predictive text and tools that help people interact with digital devices. The tools should be tested with the people who use them."
+    },
+    {
+      "question": "How is AI used in weather forecasting?",
+      "variations": [
+        "Can AI predict the weather?",
+        "How does artificial intelligence help meteorologists?",
+        "What is AI weather prediction?",
+        "How can machine learning analyze climate data?"
+      ],
+      "answer": "AI can analyze large amounts of weather and climate data, identify patterns and help produce forecasts or early-warning information. Forecasts still contain uncertainty and should be checked against trusted meteorological sources."
+    },
+    {
+      "question": "How can AI help protect the environment?",
+      "variations": [
+        "What are environmental applications of AI?",
+        "Can AI help with climate change?",
+        "How is AI used in wildlife conservation?",
+        "How does AI monitor pollution?"
+      ],
+      "answer": "AI can support environmental work by analyzing satellite images, monitoring pollution, tracking changes in forests and wildlife habitats, improving energy use and helping researchers study climate patterns. AI itself also uses computing resources and energy."
+    },
+    {
+      "question": "How is AI used in entertainment?",
+      "variations": [
+        "How does AI help the film industry?",
+        "What are the uses of AI in music and games?",
+        "How do streaming platforms use AI?",
+        "Can AI recommend movies and songs?"
+      ],
+      "answer": "AI is used in entertainment for content recommendations, game behavior, animation support, audio and video editing, visual effects and content organization. Creators should consider consent, copyright and transparency when using AI-generated material."
+    },
+    {
+      "question": "How is AI used in cybersecurity?",
+      "variations": [
+        "Can AI help protect computer systems?",
+        "How does AI detect cyber threats?",
+        "What is the role of machine learning in cybersecurity?",
+        "How can AI identify unusual network activity?"
+      ],
+      "answer": "AI can help cybersecurity teams identify unusual activity, prioritize alerts, detect patterns associated with threats and analyze large volumes of security data. It can also make mistakes, so trained professionals must verify alerts and decisions."
+    },
+    {
+      "question": "How does AI help in scientific research?",
+      "variations": [
+        "What are the uses of AI in research?",
+        "Can AI help scientists make discoveries?",
+        "How is AI used in laboratories?",
+        "How does artificial intelligence analyze scientific data?"
+      ],
+      "answer": "AI can help researchers analyze large datasets, identify patterns, summarize literature, assist with simulations and generate ideas for further investigation. Research findings still need validation, reproducible methods and expert review."
+    },
+    {
+      "question": "What are the benefits of Artificial Intelligence?",
+      "variations": [
+        "What are the advantages of AI?",
+        "Why is AI useful?",
+        "How does AI benefit society?",
+        "What positive impact can AI have?"
+      ],
+      "answer": "Potential benefits of AI include faster data analysis, support for repetitive tasks, improved accessibility, personalized services, pattern detection, decision support and assistance in fields such as healthcare, education, agriculture and research. Benefits depend on responsible design and use."
+    },
+    {
+      "question": "What are the major risks of Artificial Intelligence?",
+      "variations": [
+        "What dangers or risks are associated with AI?",
+        "What can go wrong when AI is used?",
+        "What are the negative effects of AI?",
+        "What risks should AI developers consider?"
+      ],
+      "answer": "Major AI risks include inaccurate outputs, unfair bias, privacy problems, security vulnerabilities, over-reliance, lack of transparency, misuse and disruption to some kinds of work. Risk controls, testing, human oversight and accountability are important."
+    },
+    {
+      "question": "Why does AI need large amounts of data?",
+      "variations": [
+        "Why is data important for AI?",
+        "Can AI work without data?",
+        "How does training data affect an AI model?",
+        "Why do machine learning systems depend on datasets?"
+      ],
+      "answer": "Many AI systems learn patterns from examples, so the amount, quality, relevance and diversity of training data can strongly affect their performance. Some AI methods use less data or other forms of information, but data quality remains important."
+    },
+    {
+      "question": "How does poor-quality data affect AI?",
+      "variations": [
+        "What happens if AI is trained on incorrect data?",
+        "Can bad data make an AI model inaccurate?",
+        "Why is data cleaning important in machine learning?",
+        "What is the effect of incomplete datasets?"
+      ],
+      "answer": "Poor-quality, incomplete, outdated or incorrectly labeled data can cause an AI system to learn misleading patterns and produce unreliable results. Data checking, cleaning, documentation and ongoing evaluation help reduce this problem."
+    },
+    {
+      "question": "Why can AI produce biased results?",
+      "variations": [
+        "How does bias enter an AI model?",
+        "Why are AI decisions sometimes unfair?",
+        "Can training data create discrimination in AI?",
+        "What causes unfairness in artificial intelligence?"
+      ],
+      "answer": "Bias can enter AI through unrepresentative training data, historical inequalities, labeling choices, model design or the way results are used. Developers should test performance across relevant groups and involve appropriate human review."
+    },
+    {
+      "question": "Does AI always give correct answers?",
+      "variations": [
+        "Can I trust every AI answer?",
+        "Is AI 100 percent accurate?",
+        "Why should AI answers be checked?",
+        "Can artificial intelligence make mistakes?"
+      ],
+      "answer": "No. AI can misunderstand a question, use incomplete information, make calculation errors or generate false statements. Check important information with reliable sources, especially for health, legal, financial or safety-related decisions."
+    },
+    {
+      "question": "Can AI understand emotions like humans?",
+      "variations": [
+        "Does AI have real feelings?",
+        "Can machines feel happy or sad?",
+        "Does an AI chatbot experience emotions?",
+        "Can AI genuinely empathize?"
+      ],
+      "answer": "AI can identify patterns in emotional language or respond in an empathetic style, but this does not mean it experiences feelings or emotions like a human being."
+    },
+    {
+      "question": "Can AI replace human intelligence?",
+      "variations": [
+        "Will AI completely replace people?",
+        "Is artificial intelligence smarter than humans?",
+        "Can machines replace human thinking?",
+        "What can humans do better than AI?"
+      ],
+      "answer": "AI can perform some tasks very effectively, but it does not replace the full range of human abilities. People contribute lived experience, responsibility, social understanding, values, creativity and judgment in ways current AI systems do not fully reproduce."
+    },
+    {
+      "question": "What is the difference between AI and human intelligence?",
+      "variations": [
+        "How is machine intelligence different from human intelligence?",
+        "Compare human thinking with artificial intelligence.",
+        "Are AI and human intelligence the same?",
+        "What makes human intelligence different?"
+      ],
+      "answer": "AI systems process data and perform tasks using computational models. Human intelligence includes biological learning, lived experience, emotions, social relationships, flexible understanding and personal responsibility. The two are not the same."
+    },
+    {
+      "question": "What is explainable AI?",
+      "variations": [
+        "What does XAI mean?",
+        "Why should AI decisions be explainable?",
+        "How can we understand an AI prediction?",
+        "What is interpretable artificial intelligence?"
+      ],
+      "answer": "Explainable AI (XAI) refers to methods that help people understand how an AI system produces a prediction or recommendation. Explanations can support debugging, trust and accountability, although some complex models are difficult to explain fully."
+    },
+    {
+      "question": "What is data privacy in AI?",
+      "variations": [
+        "Why is privacy important in artificial intelligence?",
+        "How can AI affect personal data?",
+        "What is privacy protection in machine learning?",
+        "Can AI systems expose private information?"
+      ],
+      "answer": "Data privacy in AI means protecting personal or sensitive information used, stored or processed by AI systems. Good practices include collecting only necessary data, limiting access, securing information and following applicable privacy rules."
+    },
+    {
+      "question": "Why is human supervision important in AI?",
+      "variations": [
+        "Why should humans check AI decisions?",
+        "What is human-in-the-loop AI?",
+        "Should AI work without human control?",
+        "Why is human oversight needed for AI?"
+      ],
+      "answer": "Human supervision helps catch errors, assess context, handle unusual cases and ensure that decisions follow appropriate values and rules. It is especially important when AI affects people's opportunities, rights, health or safety."
+    },
+    {
+      "question": "What is automation in Artificial Intelligence?",
+      "variations": [
+        "How does AI automate tasks?",
+        "What is AI-powered automation?",
+        "Can AI do repetitive work automatically?",
+        "Explain automation using AI."
+      ],
+      "answer": "AI-powered automation uses AI techniques to perform or assist with tasks that may involve recognizing patterns, processing language, classifying information or making predictions. Automation should be monitored and designed with clear limits."
+    },
+    {
+      "question": "Will AI take away jobs?",
+      "variations": [
+        "Will artificial intelligence cause unemployment?",
+        "How can AI affect employment?",
+        "Can AI replace workers?",
+        "What is the impact of AI on future jobs?"
+      ],
+      "answer": "AI may automate some tasks, change job roles and create demand for new skills. Its effects will differ across industries. Learning to work with digital tools, building adaptable skills and supporting workers through change can help people prepare."
+    },
+    {
+      "question": "What skills are useful for a career in AI?",
+      "variations": [
+        "What should I learn to become an AI engineer?",
+        "Which skills are needed for artificial intelligence jobs?",
+        "How can students start learning AI?",
+        "What subjects are important for an AI career?"
+      ],
+      "answer": "Useful foundations include mathematics, statistics, programming (often Python), data handling, machine learning concepts, problem-solving and communication. Depending on the role, learners may also study deep learning, databases, cloud tools, model evaluation and responsible AI."
+    },
+    {
+      "question": "What is responsible AI?",
+      "variations": [
+        "How can AI be used responsibly?",
+        "What does trustworthy AI mean?",
+        "What are responsible artificial intelligence practices?",
+        "How do developers make AI safer and fairer?"
+      ],
+      "answer": "Responsible AI means designing, developing and using AI with attention to fairness, privacy, security, transparency, reliability, accessibility and accountability. It also includes testing systems and providing ways to challenge or correct harmful outcomes."
+    },
+    {
+      "question": "What is the environmental cost of AI?",
+      "variations": [
+        "Does AI use electricity?",
+        "How does AI affect the environment?",
+        "Why do AI data centers consume energy?",
+        "Does training AI require resources?"
+      ],
+      "answer": "Developing and running AI can require computing power, electricity, cooling and hardware resources. The impact varies by system and energy source. Efficient models, clean energy and careful use can help reduce environmental costs."
+    },
+    {
+      "question": "What is the difference between AI, ML and Deep Learning?",
+      "variations": [
+        "Explain AI vs ML vs DL.",
+        "Is deep learning part of machine learning?",
+        "How are artificial intelligence machine learning and deep learning related?",
+        "Show the relationship between AI ML and DL."
+      ],
+      "answer": "Artificial Intelligence is the broad field of building systems that perform tasks associated with intelligence. Machine Learning is a subset of AI that learns patterns from data. Deep Learning is a subset of Machine Learning that uses multi-layer neural networks."
+    },
+    {
+      "question": "What is Generative AI used for?",
+      "variations": [
+        "What tasks can generative AI perform?",
+        "How can people use GenAI?",
+        "What can generative artificial intelligence create?",
+        "Give examples of generative AI applications."
+      ],
+      "answer": "Generative AI can help draft and summarize text, explain concepts, translate language, create images or audio, assist with coding and brainstorm ideas. Its outputs may be inaccurate or reflect bias, so users should review them."
+    },
+    {
+      "question": "What is predictive analytics in AI?",
+      "variations": [
+        "How does AI predict future trends?",
+        "What is prediction using machine learning?",
+        "Can AI forecast customer demand?",
+        "Explain AI-based predictive analysis."
+      ],
+      "answer": "Predictive analytics uses historical and current data with statistical or machine learning methods to estimate likely future outcomes. Predictions are not guarantees and may become less reliable when conditions change."
+    },
+    {
+      "question": "What is recommendation system in AI?",
+      "variations": [
+        "How does AI recommend movies or products?",
+        "What are recommendation algorithms?",
+        "How do shopping apps suggest items?",
+        "Explain personalized recommendations."
+      ],
+      "answer": "A recommendation system estimates which items a user may find relevant by analyzing information such as previous activity, item features or patterns from similar users. Recommendations can be inaccurate and may create filter bubbles."
+    },
+    {
+      "question": "What is speech recognition in AI?",
+      "variations": [
+        "How does AI convert speech to text?",
+        "What is automatic speech recognition?",
+        "How do voice assistants understand spoken words?",
+        "Can AI recognize human speech?"
+      ],
+      "answer": "Speech recognition is an AI task that converts spoken language into text or commands. Accuracy can depend on accent, background noise, speaking style, language and the quality of the audio."
+    },
+    {
+      "question": "What is machine translation?",
+      "variations": [
+        "How does AI translate languages?",
+        "What is automatic language translation?",
+        "Can AI translate Bengali to English?",
+        "Explain neural machine translation."
+      ],
+      "answer": "Machine translation uses computational methods, often neural networks, to translate text or speech from one language to another. Translations can miss cultural meaning, idioms or context, so important translations should be reviewed."
+    },
+    {
+      "question": "What is data annotation in machine learning?",
+      "variations": [
+        "What is data labeling?",
+        "Why do AI datasets need labels?",
+        "How are images labeled for AI training?",
+        "Explain annotation of training data."
+      ],
+      "answer": "Data annotation is the process of adding labels or useful descriptions to data, such as marking objects in images or assigning categories to text. Correct and consistent annotations help supervised machine learning models learn."
+    },
+    {
+      "question": "What is model evaluation in AI?",
+      "variations": [
+        "How do we test an AI model?",
+        "Why is model testing important?",
+        "What are evaluation metrics in machine learning?",
+        "How can we know whether an AI model works well?"
+      ],
+      "answer": "Model evaluation measures how well an AI system performs on suitable data and tasks. Depending on the problem, measures may include accuracy, precision, recall, F1-score, error rates, robustness, fairness and performance on unseen data."
+    },
+    {
+      "question": "What is over-reliance on AI?",
+      "variations": [
+        "Why should people not depend completely on AI?",
+        "What happens when users trust AI too much?",
+        "Can excessive AI use affect decision-making?",
+        "Explain overdependence on artificial intelligence."
+      ],
+      "answer": "Over-reliance happens when people accept AI outputs without checking them or stop applying their own judgment. This can allow errors to spread and weaken human decision-making. AI should support, not replace, careful thinking."
+    },
+    {
+      "question": "Can AI work without the internet?",
+      "variations": [
+        "Does every AI tool need internet access?",
+        "Can artificial intelligence run offline?",
+        "What is on-device AI?",
+        "Can a computer use an AI model locally?"
+      ],
+      "answer": "Some AI systems need internet access because they run on remote servers, while smaller or specially designed models can run locally on a device. Offline use depends on the model, hardware and software."
+    },
+    {
+      "question": "What is edge AI?",
+      "variations": [
+        "Explain AI on devices.",
+        "What does edge computing mean in AI?",
+        "Can AI run on phones or sensors?",
+        "What is on-device artificial intelligence?"
+      ],
+      "answer": "Edge AI means running AI processing on or near the device that collects the data, such as a phone, camera or sensor, rather than sending everything to a distant cloud server. It can reduce delay and network use, but devices have limited resources."
+    },
+    {
+      "question": "What is cloud AI?",
+      "variations": [
+        "How does AI work in the cloud?",
+        "What are cloud-based AI services?",
+        "What is the difference between edge AI and cloud AI?",
+        "Where are online AI models hosted?"
+      ],
+      "answer": "Cloud AI refers to AI services or models that run on remote computing infrastructure and are accessed over a network. It can provide substantial computing resources, but may depend on connectivity and requires attention to data security and privacy."
+    },
+    {
+      "question": "What is multimodal AI?",
+      "variations": [
+        "Can AI understand text images and audio together?",
+        "What does multimodal artificial intelligence mean?",
+        "Explain models that process different data types.",
+        "What is a multimodal model?"
+      ],
+      "answer": "Multimodal AI can process or combine more than one type of information, such as text, images, audio or video. This can support tasks like answering questions about an image or understanding spoken instructions."
+    },
+    {
+      "question": "What is AI model training?",
+      "variations": [
+        "How is an AI model trained?",
+        "What happens when machine learning models learn?",
+        "Explain the training process of AI.",
+        "How does a model learn from examples?"
+      ],
+      "answer": "AI model training is the process of adjusting a model using data and a learning method so that it performs a task more effectively. Training is usually followed by validation, testing and monitoring."
+    },
+    {
+      "question": "What is model deployment in AI?",
+      "variations": [
+        "What happens after an AI model is trained?",
+        "How do developers put an AI model into use?",
+        "Explain deploying a machine learning model.",
+        "What is production deployment for AI?"
+      ],
+      "answer": "Model deployment means making a trained AI model available for use in an application, website, device or service. After deployment, developers should monitor its performance, reliability, security and changes in real-world data."
+    },
+    {
+      "question": "What is concept drift in machine learning?",
+      "variations": [
+        "Why can an AI model become less accurate over time?",
+        "What happens when real-world data changes?",
+        "Explain data drift and concept drift.",
+        "Why should deployed AI models be monitored?"
+      ],
+      "answer": "Concept drift occurs when the relationship between input data and the outcome a model is trying to predict changes over time. A model may then become less accurate and need evaluation or retraining."
+    },
+    {
+      "question": "What are the limitations of AI in healthcare?",
+      "variations": [
+        "What problems can AI have in medicine?",
+        "Can medical AI make mistakes?",
+        "What are the risks of AI diagnosis?",
+        "Why should doctors review AI medical results?"
+      ],
+      "answer": "Healthcare AI can make incorrect predictions, perform differently across patient groups, rely on incomplete data or be difficult to explain. It may not understand a patient's full situation. Qualified healthcare professionals must make or supervise clinical decisions."
+    },
+    {
+      "question": "What are the limitations of AI in education?",
+      "variations": [
+        "What are the disadvantages of AI for students?",
+        "Can AI give students wrong information?",
+        "What problems can AI tutors have?",
+        "Why should teachers supervise educational AI?"
+      ],
+      "answer": "Education AI may provide incorrect explanations, miss a student's learning needs, reflect bias, reduce independent practice if overused or create privacy concerns. Teachers should guide its use and students should verify important information."
+    },
+    {
+      "question": "What are the limitations of AI in banking?",
+      "variations": [
+        "What are the risks of AI in financial services?",
+        "Can AI make unfair banking decisions?",
+        "What problems can banks face when using AI?",
+        "Why is AI risk management important in finance?"
+      ],
+      "answer": "AI in banking may produce inaccurate risk estimates, reflect bias in historical data, expose sensitive information or be difficult to explain. Financial institutions need security, testing, human review and clear accountability."
+    },
+    {
+      "question": "What are the limitations of AI in agriculture?",
+      "variations": [
+        "What problems can AI have in farming?",
+        "Why may agricultural AI predictions fail?",
+        "What are the challenges of using AI on farms?",
+        "Can AI tools work for every crop and region?"
+      ],
+      "answer": "Agricultural AI may not work equally well across different crops, climates or regions. It can depend on reliable sensors, images, connectivity and local data. Weather and field conditions can change, so farmers should combine AI suggestions with local knowledge."
+    },
+    {
+      "question": "What are the limitations of AI in transportation?",
+      "variations": [
+        "What are the challenges of AI in transport?",
+        "Can AI traffic systems fail?",
+        "What are the limits of autonomous driving technology?",
+        "Why does transport AI need safety testing?"
+      ],
+      "answer": "Transportation AI can struggle with unusual road conditions, unpredictable behavior, poor weather, sensor errors and incomplete data. Systems need extensive safety testing, clear operating limits and human responsibility."
+    },
+    {
+      "question": "What are the limitations of AI in business?",
+      "variations": [
+        "What are the disadvantages of using AI in companies?",
+        "Why can business AI recommendations be wrong?",
+        "What challenges do organizations face with AI?",
+        "Can AI decisions harm a business?"
+      ],
+      "answer": "Business AI may use outdated or incomplete data, produce inaccurate forecasts, expose confidential information or fail to understand organizational context. It can also require significant setup and maintenance. Important decisions need review by responsible people."
+    },
+    {
+      "question": "What are the limitations of AI chatbots?",
+      "variations": [
+        "Why do AI chatbots misunderstand questions?",
+        "What can a chatbot not do well?",
+        "Why does my chatbot return unrelated answers?",
+        "What are common chatbot problems?"
+      ],
+      "answer": "AI chatbots may misunderstand wording, miss context, return outdated or incorrect information, struggle with unfamiliar questions and produce repetitive answers. Their quality depends on the model, knowledge source, data and testing. Important answers should be verified."
+    },
+    {
+      "question": "Why does an AI chatbot give the wrong FAQ answer?",
+      "variations": [
+        "Why is my FAQ bot matching the wrong question?",
+        "Why does a chatbot answer a different question?",
+        "How can TF-IDF chatbot retrieval fail?",
+        "Why does my FAQ chatbot misunderstand a question?"
+      ],
+      "answer": "A retrieval-based FAQ chatbot may choose the wrong answer when two questions share similar words, when the FAQ bank lacks the exact topic, or when the similarity threshold is too low. Add clear question variations, avoid overlapping wording, test many examples and use a suitable fallback when no match is strong enough."
+    },
+    {
+      "question": "How can we improve an AI FAQ chatbot?",
+      "variations": [
+        "How do I make my FAQ chatbot more accurate?",
+        "What features can improve a question-answer chatbot?",
+        "How can I reduce wrong chatbot responses?",
+        "How do developers improve FAQ matching?"
+      ],
+      "answer": "Improve an FAQ chatbot by expanding and organizing its knowledge base, adding realistic question variations, removing duplicate or confusing entries, testing paraphrases, setting a suitable confidence threshold and providing a clear fallback. More advanced systems can use sentence embeddings or a language model with verified knowledge."
+    },
+    {
+      "question": "What is the future of Artificial Intelligence?",
+      "variations": [
+        "How will AI develop in the future?",
+        "What is the future scope of AI?",
+        "How may AI change society?",
+        "What can we expect from AI in coming years?"
+      ],
+      "answer": "AI is likely to become more integrated into work, education, research, healthcare and everyday tools. Future progress will depend not only on technical capability but also on safety, fairness, privacy, regulation, public trust and human choices."
+    },
+    {
+      "question": "What is the role of AI in smart homes?",
+      "variations": [
+        "How is AI used in smart home devices?",
+        "Can AI control home appliances?",
+        "What are examples of home automation with AI?",
+        "How do smart assistants use AI?"
+      ],
+      "answer": "AI can support smart homes through voice assistants, energy-use recommendations, device automation, activity pattern recognition and smart security alerts. Users should review privacy settings and secure connected devices."
+    },
+    {
+      "question": "How is AI used in e-commerce?",
+      "variations": [
+        "How do online shopping websites use AI?",
+        "Can AI recommend products to customers?",
+        "What is AI in online retail?",
+        "How does AI help online stores?"
+      ],
+      "answer": "E-commerce platforms may use AI for product recommendations, search ranking, customer support, demand forecasting, inventory planning and fraud detection. Recommendations can reflect incomplete data and should not be treated as neutral or always accurate."
+    },
+    {
+      "question": "How is AI used in law?",
+      "variations": [
+        "Can AI help lawyers?",
+        "What are the uses of AI in legal work?",
+        "How does artificial intelligence support legal research?",
+        "Can AI review legal documents?"
+      ],
+      "answer": "AI tools can assist legal professionals with document organization, search, summarization and drafting support. They can miss important details or invent legal references, so qualified legal professionals must verify all outputs and remain responsible for legal advice."
+    },
+    {
+      "question": "How is AI used in sports?",
+      "variations": [
+        "Can AI analyze sports performance?",
+        "What are the applications of AI in sports?",
+        "How do teams use machine learning?",
+        "Can AI help coaches study matches?"
+      ],
+      "answer": "AI can help sports teams analyze performance data, review match footage, estimate player workload, support strategy and improve fan experiences. Results depend on data quality and should be interpreted by coaches and specialists."
+    },
+    {
+      "question": "How is AI used in space exploration?",
+      "variations": [
+        "What does AI do in space missions?",
+        "How do space agencies use artificial intelligence?",
+        "Can AI help analyze telescope data?",
+        "What are the applications of AI in astronomy?"
+      ],
+      "answer": "AI can help analyze astronomical images, classify objects, process large scientific datasets, plan some robotic operations and support spacecraft data analysis. Space missions still require rigorous engineering, testing and human oversight."
+    },
+
+{
+  "question": "How does AI contribute to different fields?",
+  "variations": [
+    "Explain AI contribution in different fields.",
+    "What are the contributions of AI in various fields?",
+    "How is AI useful in different industries?",
+    "Describe the role of AI in different sectors.",
+    "How does artificial intelligence help different industries?",
+    "What impact does AI have on different fields?",
+    "Explain the applications and contributions of AI in various fields.",
+    "How is AI transforming different sectors?",
+    "Give examples of AI contributions in real life.",
+    "What role does AI play in healthcare, education and business?",
+    "How does AI benefit different areas of society?"
+  ],
+  "answer": "Artificial Intelligence contributes to many fields in different ways:\n\n1. Healthcare: AI helps analyze medical images, identify possible health risks and support medical research.\n2. Education: AI provides personalized learning, tutoring support and automatic feedback.\n3. Agriculture: AI helps monitor crops, detect plant diseases and support irrigation decisions.\n4. Banking and Finance: AI helps detect fraud, analyze financial data and provide customer support.\n5. Transportation: AI supports traffic prediction, route planning and driver-assistance systems.\n6. Business: AI helps analyze data, forecast demand and automate repetitive tasks.\n7. Manufacturing: AI helps inspect product quality and predict equipment maintenance needs.\n8. Entertainment: AI recommends movies, music and other content based on user preferences.\n9. Cybersecurity: AI helps identify unusual activities and possible cyber threats.\n10. Environment: AI helps monitor pollution, analyze climate data and support wildlife conservation.\n\nThus, AI improves efficiency, supports decision-making and helps solve problems across many industries."
+}
+
+  ]
+}
+

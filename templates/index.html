@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="MindMate AI is an intelligent FAQ chatbot that helps you explore Artificial Intelligence, Machine Learning, Deep Learning and more.">
+
+    <title>AI FAQ Chatbot - MindMate</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- MOBILE SIDEBAR OVERLAY -->
+        <div class="sidebar-overlay"
+             id="sidebarOverlay"
+             aria-hidden="true">
+        </div>
+
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <!-- BRAND -->
+            <div class="brand">
+
+                <div class="brand-icon">✦</div>
+
+                <div class="brand-text">
+                    <h2>MindMate</h2>
+                    <p>AI Knowledge Assistant</p>
+                </div>
+
+                <button class="close-sidebar-btn"
+                        id="closeSidebarBtn"
+                        type="button"
+                        aria-label="Close menu">
+                    ✕
+                </button>
+
+            </div>
+
+
+            <!-- NEW CHAT BUTTON -->
+            <button class="new-chat-btn"
+                    id="newChatBtn"
+                    type="button">
+
+                <span>＋</span>
+                New Conversation
+
+            </button>
+
+
+            <!-- ASSISTANT SECTION -->
+            <div class="sidebar-section">
+
+                <p class="section-title">YOUR ASSISTANT</p>
+
+                <div class="assistant-card">
+
+                    <div class="assistant-avatar">AI</div>
+
+                    <div class="assistant-info">
+                        <h4>AI Assistant</h4>
+                        <span class="online-status">● Online</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- TOPICS SECTION -->
+            <div class="sidebar-section topics-section">
+
+                <p class="section-title">TOPICS YOU CAN ASK</p>
+
+                <div class="topic-item">✦ Artificial Intelligence</div>
+
+                <div class="topic-item">✦ Machine Learning</div>
+
+                <div class="topic-item">✦ Deep Learning</div>
+
+                <div class="topic-item">✦ Natural Language Processing</div>
+
+                <div class="topic-item">✦ Computer Vision</div>
+
+                <div class="topic-item">✦ Generative AI</div>
+
+            </div>
+
+
+            <!-- RECENT CONVERSATIONS -->
+            <div class="sidebar-section recent-section">
+
+                <p class="section-title">RECENT CONVERSATIONS</p>
+
+                <div id="chatHistory" class="chat-history">
+
+                    <!-- Chat history will be added dynamically using JavaScript -->
+
+                </div>
+
+            </div>
+
+
+            <!-- SIDEBAR FOOTER -->
+            <div class="sidebar-footer">
+
+                <div class="footer-icon">✧</div>
+
+                <div>
+                    <h4>AI FAQ Chatbot</h4>
+                    <p>Powered by NLP</p>
+                </div>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+
+            <!-- HEADER -->
+            <header class="top-header">
+
+                <div class="header-left">
+
+                    <!-- MOBILE MENU BUTTON -->
+                    <button class="menu-btn"
+                            id="menuBtn"
+                            type="button"
+                            aria-label="Open menu"
+                            aria-controls="sidebar"
+                            aria-expanded="false">
+
+                        ☰
+
+                    </button>
+
+
+                    <!-- HEADER TITLE -->
+                    <div class="header-title">
+
+                        <h3>AI Knowledge Assistant</h3>
+
+                        <p>
+                            Explore the world of Artificial Intelligence
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SYSTEM STATUS -->
+                <div class="header-right">
+
+                    <span class="status-dot"></span>
+
+                    <span>System Online</span>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- CHAT AREA -->
+            <section class="chat-area"
+                     id="chatArea"
+                     aria-live="polite">
+
+
+                <!-- WELCOME SCREEN -->
+                <div class="welcome-screen" id="welcomeScreen">
+
+
+                    <!-- WELCOME ICON -->
+                    <div class="welcome-icon">✦</div>
+
+
+                    <p class="welcome-label">
+                        YOUR AI KNOWLEDGE PARTNER
+                    </p>
+
+
+                    <!-- MAIN HEADING -->
+                    <h1>
+                        Hello! What would you like to
+                        <span>learn today?</span>
+                    </h1>
+
+
+                    <!-- DESCRIPTION -->
+                    <p class="welcome-description">
+
+                        Ask me anything about Artificial Intelligence,
+                        Machine Learning, Deep Learning and more.
+
+                    </p>
+
+
+
+                    <!-- SUGGESTION CARDS -->
+                    <div class="suggestion-container">
+
+
+                        <!-- AI -->
+                        <button class="suggestion-card"
+                                type="button"
+                                data-question="What is Artificial Intelligence?">
+
+                            <span class="suggestion-icon">🤖</span>
+
+                            <div>
+                                <h4>Artificial Intelligence</h4>
+
+                                <p>
+                                    Learn about AI and its applications.
+                                </p>
+                            </div>
+
+                        </button>
+
+
+
+                        <!-- MACHINE LEARNING -->
+                        <button class="suggestion-card"
+                                type="button"
+                                data-question="What is Machine Learning?">
+
+                            <span class="suggestion-icon">🧠</span>
+
+                            <div>
+                                <h4>Machine Learning</h4>
+
+                                <p>
+                                    Understand how machines learn.
+                                </p>
+                            </div>
+
+                        </button>
+
+
+
+                        <!-- DEEP LEARNING -->
+                        <button class="suggestion-card"
+                                type="button"
+                                data-question="What is Deep Learning?">
+
+                            <span class="suggestion-icon">⚡</span>
+
+                            <div>
+                                <h4>Deep Learning</h4>
+
+                                <p>
+                                    Explore neural networks.
+                                </p>
+                            </div>
+
+                        </button>
+
+
+
+                        <!-- GENERATIVE AI -->
+                        <button class="suggestion-card"
+                                type="button"
+                                data-question="What is Generative AI?">
+
+                            <span class="suggestion-icon">✨</span>
+
+                            <div>
+                                <h4>Generative AI</h4>
+
+                                <p>
+                                    Discover AI content generation.
+                                </p>
+                            </div>
+
+                        </button>
+
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- CHAT INPUT FOOTER -->
+            <footer class="chat-footer">
+
+
+                <!-- INPUT WRAPPER -->
+                <div class="input-wrapper">
+
+
+                    <!-- USER INPUT -->
+                    <input
+                        type="text"
+                        id="userInput"
+                        placeholder="Ask anything about Artificial Intelligence..."
+                        autocomplete="off"
+                        aria-label="Type your question"
+                    >
+
+
+                    <!-- SEND BUTTON -->
+                    <button
+                        class="send-btn"
+                        id="sendBtn"
+                        type="button"
+                        aria-label="Send message">
+
+                        ➤
+
+                    </button>
+
+
+                </div>
+
+
+                <!-- INPUT NOTE -->
+                <p class="input-note">
+
+                    MindMate AI Assistant · Ask questions about AI and ML
+
+                </p>
+
+
+            </footer>
+
+
+        </main>
+
+    </div>
+
+
+
+    <!-- JAVASCRIPT -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
