@@ -4,6 +4,10 @@ MindMate AI is an AI-powered FAQ chatbot developed as part of the CodeAlpha Arti
 
 It helps users find answers to frequently asked questions related to Artificial Intelligence through an interactive chat interface.
 
+## 🌐 Live Demo
+
+👉 https://codealpha-faqchatbot-6del.onrender.com/
+
 ## ✨ Features
 
 - AI and Artificial Intelligence focused FAQ chatbot
@@ -61,39 +65,39 @@ The chatbot uses Natural Language Processing techniques:
 
 ## 🚀 Installation and Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ishitaghosh906-arch/CodeAlpha_FAQChatbot.git
 ```
 
-### 2. Navigate to the project directory
+### 2. Navigate to the Project Directory
 
 ```bash
 cd CodeAlpha_FAQChatbot
 ```
 
-### 3. Create a virtual environment
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-### 4. Activate the virtual environment
+### 4. Activate the Virtual Environment
 
-Windows:
+**Windows:**
 
 ```bash
 venv\Scripts\activate
 ```
 
-### 5. Install dependencies
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 6. Run the application
+### 6. Run the Application
 
 ```bash
 python app.py
@@ -111,13 +115,15 @@ The chatbot uses `faq_data.json` to store questions, answers, and question varia
 
 ## 🎯 Internship Project
 
-Developed as part of the CodeAlpha Artificial Intelligence Internship.
+Developed as part of the **CodeAlpha Artificial Intelligence Internship**.
 
 ## 👩‍💻 Author
 
-Ishita Ghosh
+**Ishita Ghosh**
 
 B.Tech – Information Technology
+
+GitHub: https://github.com/ishitaghosh906-arch
 
 ## 📄 License
 
